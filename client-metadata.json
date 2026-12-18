@@ -1,0 +1,16 @@
+{
+  "client_id": "https://dt41martins.github.io/client-metadata.json",
+  "client_name": "Martins n8n Automation",
+  "client_uri": "https://dt41martins.github.io/",
+  "redirect_uris": [
+    "http://localhost:5678/rest/oauth2-credential/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
